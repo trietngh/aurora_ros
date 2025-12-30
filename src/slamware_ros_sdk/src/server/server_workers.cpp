@@ -491,8 +491,8 @@ namespace slamware_ros_sdk {
         fillRangeMinMaxInMsg_(points, msgScan);
 
         bool isLaserDataReverse = false;
-        if ((points.back().angle < points.front().angle && !srvParams.getParameter<bool>("ladar_data_clockwise")) ||
-            (points.back().angle > points.front().angle && srvParams.getParameter<bool>("ladar_data_clockwise")))
+        if ((points.back().angle < points.front().angle && !srvParams.getParameter<bool>("lidar_data_clockwise")) ||
+            (points.back().angle > points.front().angle && srvParams.getParameter<bool>("lidar_data_clockwise")))
         {
             isLaserDataReverse = true;
         }
@@ -500,7 +500,7 @@ namespace slamware_ros_sdk {
         // if (srvParams.angle_compensate)
         if (srvParams.getParameter<bool>("angle_compensate"))
         {
-            compensateAndfillRangesInMsg_(points, srvParams.getParameter<bool>("ladar_data_clockwise"), isLaserDataReverse, msgScan);
+            compensateAndfillRangesInMsg_(points, srvParams.getParameter<bool>("lidar_data_clockwise"), isLaserDataReverse, msgScan);
         }
         else
         {

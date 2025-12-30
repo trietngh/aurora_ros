@@ -20,7 +20,7 @@
   <param name="map_pub_period"           value="0.2"/>
   <param name="imu_raw_data_period"      value="0.005"/>
 
-  <param name= "ladar_data_clockwise"    value= "true"/>
+  <param name= "lidar_data_clockwise"    value= "true"/>
   <!-- <param name = "robot_pose_topic"            value = "robot_pose"/> -->
   <param name="no_preview_image"  value="false"/>
   <param name="raw_image_on"  value="false"/>

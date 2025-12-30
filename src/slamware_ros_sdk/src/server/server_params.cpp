@@ -24,7 +24,7 @@ namespace slamware_ros_sdk {
         this->declare_parameter<int>("reconn_wait_ms", 1000 * 3);
 
         this->declare_parameter<bool>("angle_compensate", true);
-        this->declare_parameter<bool>("ladar_data_clockwise", true);
+        this->declare_parameter<bool>("lidar_data_clockwise", true);
 
         this->declare_parameter<std::string>("robot_frame", "base_link");
         this->declare_parameter<std::string>("laser_frame", "laser");
@@ -88,8 +88,8 @@ namespace slamware_ros_sdk {
         if (nhRos->has_parameter("angle_compensate")) {
             nhRos->declare_parameter<bool>("angle_compensate", bVal);
         }
-        if (nhRos->has_parameter("ladar_data_clockwise")) {
-            nhRos->declare_parameter<bool>("ladar_data_clockwise", bVal);
+        if (nhRos->has_parameter("lidar_data_clockwise")) {
+            nhRos->declare_parameter<bool>("lidar_data_clockwise", bVal);
         }
 
         if (nhRos->has_parameter("robot_frame")) {
