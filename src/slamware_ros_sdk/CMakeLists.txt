@@ -158,13 +158,9 @@ install(FILES
 
 install(DIRECTORY 
   rviz
-	DESTINATION share/${PROJECT_NAME}
-)
-
-# Install launch files.
-install(DIRECTORY
   launch
-  DESTINATION share/${PROJECT_NAME}/
+  models
+	DESTINATION share/${PROJECT_NAME}
 )
 
 ament_package()
